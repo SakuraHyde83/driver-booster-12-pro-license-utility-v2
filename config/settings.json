@@ -1,0 +1,12 @@
+{
+  "package": "Driver Booster 12 Pro License Setup Utility",
+  "version": "v2.3.7",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
