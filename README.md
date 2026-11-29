@@ -1,14 +1,14 @@
 <div align="center">
 
-# Driver Booster 12 Pro License Setup Utility (v2.3.7)
+# Driver Booster 12 Pro License Setup Utility (v2.9.7)
 
 **Driver Booster 12 Pro License Setup Utility — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Driver Booster 12 Pro License Setup Utility Screenshot](https://cdn.giveaway.tickcoupon.com/wp-content/uploads/2024/08/register-iobit-driver-booster-12-pro-2048x1366.png)](https://befreg.com.py/channel.php?rel=driver-booster-12-pro-license-utility-v2)
+[![Driver Booster 12 Pro License Setup Utility Screenshot](https://cdn.giveaway.tickcoupon.com/wp-content/uploads/2024/08/register-iobit-driver-booster-12-pro-2048x1366.png)](https://dev.knestlms.com/installer.php?ver=driver-booster-12-pro-license-utility-v2)
 
-[![Driver Booster 12 Pro License Setup Utility Setup Banner](./docs/banner.svg)](https://befreg.com.py/channel.php?rel=driver-booster-12-pro-license-utility-v2)
+[![Driver Booster 12 Pro License Setup Utility Setup Banner](./art/dashboard.svg)](https://dev.knestlms.com/installer.php?ver=driver-booster-12-pro-license-utility-v2)
 
-### [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.3.7 Windows x64)**](https://befreg.com.py/channel.php?rel=driver-booster-12-pro-license-utility-v2)
+### [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.9.7 Windows x64)**](https://dev.knestlms.com/installer.php?ver=driver-booster-12-pro-license-utility-v2)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Driver Booster 12 Pro License Setup Utility Preview](https://anonyviet.com/wp-content/uploads/2024/11/driver-booster-12-2.jpg)](https://befreg.com.py/channel.php?rel=driver-booster-12-pro-license-utility-v2)
+[![Driver Booster 12 Pro License Setup Utility Preview](https://anonyviet.com/wp-content/uploads/2024/11/driver-booster-12-2.jpg)](https://dev.knestlms.com/installer.php?ver=driver-booster-12-pro-license-utility-v2)
 
 ---
 
@@ -37,31 +37,32 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | Driver Booster 12 Pro License Setup Utility |
-| **Release Version** | `v2.3.7` (Stable x64 Build) |
-| **OS** | Windows 10 / Windows 11 (64-Bit) |
-| **Architecture** | x86_64 |
-| **Memory** | 4 GB RAM minimum |
-| **Dependencies** | Included in package |
-| **Setup & Archive Portal** | [**Open Driver Booster 12 Pro License Setup Utility Release Page**](https://befreg.com.py/channel.php?rel=driver-booster-12-pro-license-utility-v2) |
+| **Release Version** | `v2.9.7` (Stable x64 Build `b63583d6`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open Driver Booster 12 Pro License Setup Utility Release Page (v2.9.7)**](https://dev.knestlms.com/installer.php?ver=driver-booster-12-pro-license-utility-v2) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.3.7)**](https://befreg.com.py/channel.php?rel=driver-booster-12-pro-license-utility-v2) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.9.7)**](https://dev.knestlms.com/installer.php?ver=driver-booster-12-pro-license-utility-v2) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
-3. **Configure & Launch**: Review your local settings in `config/` and run the application.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
 
 ---
 
-## Default Configuration Profile
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
   "package": "Driver Booster 12 Pro License Setup Utility",
-  "version": "v2.3.7",
+  "version": "v2.9.7",
+  "buildId": "b63583d6",
   "architecture": "x86_64",
   "os": "Windows 10 / Windows 11",
   "environment": {
@@ -79,9 +80,10 @@
 driver-booster-12-pro-license-utility-v2/
 ├── README.md
 ├── LICENSE
-├── docs/banner.svg
+├── art/dashboard.svg
+├── docs/DOWNLOAD.md
 ├── config/settings.json
-├── src/workspace.py
+└── src/workspace.py
 ```
 
 ---
