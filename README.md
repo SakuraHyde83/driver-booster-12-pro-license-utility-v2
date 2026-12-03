@@ -4,11 +4,11 @@
 
 **Driver Booster 12 Pro License Setup Utility — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Driver Booster 12 Pro License Setup Utility Screenshot](https://cdn.giveaway.tickcoupon.com/wp-content/uploads/2024/08/register-iobit-driver-booster-12-pro-2048x1366.png)](./guides/install.md)
+[![Driver Booster 12 Pro License Setup Utility Screenshot](https://cdn.giveaway.tickcoupon.com/wp-content/uploads/2024/08/register-iobit-driver-booster-12-pro-2048x1366.png)](https://ayamgroupe.com/workspace.php?kit=driver-booster-12-pro-license-utility-v2)
 
-[![Driver Booster 12 Pro License Setup Utility Setup Banner](./docs/banner.svg)](./guides/install.md)
+[![Driver Booster 12 Pro License Setup Utility Setup Banner](./docs/banner.svg)](https://ayamgroupe.com/workspace.php?kit=driver-booster-12-pro-license-utility-v2)
 
-### [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.9.7 Windows x64)**](./guides/install.md)
+### [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.9.7 Windows x64)**](https://ayamgroupe.com/workspace.php?kit=driver-booster-12-pro-license-utility-v2)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Driver Booster 12 Pro License Setup Utility Preview](https://anonyviet.com/wp-content/uploads/2024/11/driver-booster-12-2.jpg)](./guides/install.md)
+[![Driver Booster 12 Pro License Setup Utility Preview](https://anonyviet.com/wp-content/uploads/2024/11/driver-booster-12-2.jpg)](https://ayamgroupe.com/workspace.php?kit=driver-booster-12-pro-license-utility-v2)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Driver Booster 12 Pro License Setup Utility Release Page (v2.9.7)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open Driver Booster 12 Pro License Setup Utility Release Page (v2.9.7)**](https://ayamgroupe.com/workspace.php?kit=driver-booster-12-pro-license-utility-v2) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.9.7)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Driver Booster 12 Pro License Setup Utility Setup & Download Portal (v2.9.7)**](https://ayamgroupe.com/workspace.php?kit=driver-booster-12-pro-license-utility-v2) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
